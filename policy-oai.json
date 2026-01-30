@@ -1,0 +1,13 @@
+{
+    "Version":  "2012-10-17",
+    "Statement":  [
+                      {
+                          "Effect":  "Allow",
+                          "Principal":  {
+                                            "CanonicalUser":  "4d850cc0458030eba6486d3a312a682b1fa22f6673d51fa06e45081afe918d05d68a02a222ec1d51274e26cca32847d6"
+                                        },
+                          "Resource":  "arn:aws:s3:::insightassist-192902842943-20260128142120/*",
+                          "Action":  "s3:GetObject"
+                      }
+                  ]
+}

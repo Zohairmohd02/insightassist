@@ -1,0 +1,47 @@
+{
+    "CallerReference":  "20260128142407",
+    "DefaultRootObject":  "index.html",
+    "Origins":  {
+                    "Quantity":  1,
+                    "Items":  [
+                                  {
+                                      "S3OriginConfig":  {
+                                                             "OriginAccessIdentity":  "origin-access-identity/cloudfront/EZT9CX7O2GG41"
+                                                         },
+                                      "Id":  "S3-origin",
+                                      "DomainName":  "insightassist-192902842943-20260128142120.s3.amazonaws.com"
+                                  }
+                              ]
+                },
+    "DefaultCacheBehavior":  {
+                                 "TargetOriginId":  "S3-origin",
+                                 "AllowedMethods":  {
+                                                        "Quantity":  2,
+                                                        "Items":  [
+                                                                      "GET",
+                                                                      "HEAD"
+                                                                  ],
+                                                        "CachedMethods":  {
+                                                                              "Quantity":  2,
+                                                                              "Items":  [
+                                                                                            "GET",
+                                                                                            "HEAD"
+                                                                                        ]
+                                                                          }
+                                                    },
+                                 "MinTTL":  0,
+                                 "ViewerProtocolPolicy":  "redirect-to-https",
+                                 "Compress":  true,
+                                 "ForwardedValues":  {
+                                                         "Cookies":  {
+                                                                         "Forward":  "none"
+                                                                     },
+                                                         "QueryString":  false
+                                                     }
+                             },
+    "Enabled":  true,
+    "ViewerCertificate":  {
+                              "CloudFrontDefaultCertificate":  true
+                          },
+    "Comment":  "insightassist-distribution"
+}
